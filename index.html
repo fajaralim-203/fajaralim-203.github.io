@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fajar Alim | Portfolio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f2937;
+      background: #f8fafc;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #7c3aed, #2563eb);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    nav {
+      background: white;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      border-bottom: 1px solid #e5e7eb;
+      z-index: 10;
+    }
+
+    nav a {
+      margin: 0 14px;
+      text-decoration: none;
+      color: #374151;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #7c3aed;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 45px 20px;
+    }
+
+    section {
+      margin-bottom: 55px;
+    }
+
+    h2 {
+      color: #5b21b6;
+      border-bottom: 2px solid #ddd6fe;
+      padding-bottom: 8px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      background: #ede9fe;
+      color: #4c1d95;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      margin-top: 20px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 18px;
+      background: #6d28d9;
+      color: white;
+      text-decoration: none;
+      border-radius: 7px;
+      margin-right: 10px;
+    }
+
+    .button:hover {
+      background: #5b21b6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #111827;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Fajar Alim</h1>
+  <p>Information Technology Student | Cybersecurity & AI</p>
+  <p>Building skills in machine learning, responsible AI, cybersecurity, and data analysis</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am an Information Technology student with interests in cybersecurity,
+      artificial intelligence, machine learning, and responsible technology.
+      I enjoy working on projects that combine technical problem-solving with
+      real-world impact.
+    </p>
+
+    <p>
+      Through coursework and AI4ALL Ignite, I have gained hands-on experience
+      working with data, machine learning models, model evaluation, bias analysis,
+      GitHub, deployment, and technical presentations.
+    </p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+
+    <div class="card">
+      <h3>George Mason University</h3>
+      <p><strong>Bachelor of Science in Information Technology</strong></p>
+      <p>Concentration: Cybersecurity</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+      <span class="skill">Python</span>
+      <span class="skill">Java</span>
+      <span class="skill">Machine Learning</span>
+      <span class="skill">Natural Language Processing</span>
+      <span class="skill">pandas</span>
+      <span class="skill">scikit-learn</span>
+      <span class="skill">TF-IDF</span>
+      <span class="skill">Logistic Regression</span>
+      <span class="skill">Linear SVC</span>
+      <span class="skill">BERT</span>
+      <span class="skill">GitHub</span>
+      <span class="skill">Streamlit</span>
+      <span class="skill">Responsible AI</span>
+      <span class="skill">Cybersecurity</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Featured Projects</h2>
+
+    <div class="card">
+      <h3>Depressive Text Detection Trained on English Reddit Posts</h3>
+
+      <p>
+        AI4ALL Ignite group project that compared Logistic Regression,
+        Linear SVC, and BERT for identifying depression-associated language
+        in English Reddit posts.
+      </p>
+
+      <p>
+        The project included data preparation, an 80/20 train-test split,
+        TF-IDF feature engineering, BERT fine-tuning, model evaluation,
+        bias analysis, responsible AI considerations, and Streamlit deployment.
+      </p>
+
+      <p>
+        BERT achieved the strongest overall performance with
+        <strong>98.43% accuracy</strong>.
+      </p>
+
+      <a class="button"
+         href="https://fajaralim-203.github.io/depressive-text-detection/"
+         target="_blank">
+         View Project Page
+      </a>
+
+      <a class="button"
+         href="https://github.com/j1mmyzz/AI4ALL-Group-13D"
+         target="_blank">
+         View Team Repository
+      </a>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>AI4ALL Ignite Experience</h2>
+
+    <div class="card">
+      <h3>AI4ALL Ignite — Summer 2026</h3>
+
+      <p>
+        During AI4ALL Ignite, I worked collaboratively on an end-to-end
+        machine learning project and developed skills in data preparation,
+        supervised learning, model evaluation, Responsible AI, bias mitigation,
+        deployment, GitHub documentation, and technical communication.
+      </p>
+
+      <p>
+        The experience strengthened my ability to explain technical findings
+        to both technical and non-technical audiences and helped me better
+        understand how responsible AI principles apply throughout the
+        machine learning lifecycle.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+
+    <p>
+      GitHub:
+      <a href="https://github.com/fajaralim-203" target="_blank">
+        github.com/fajaralim-203
+      </a>
+    </p>
+
+    <p>
+      I am interested in continuing to build experience in cybersecurity,
+      artificial intelligence, machine learning, and Information Technology.
+    </p>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 Fajar Alim | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
